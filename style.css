@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+body{
+    display: flex;
+    margin: 0;
+    padding: 0;
+   
+}
+
+.container-fluid{
+    
+    margin:0px;
+    padding:0px;
+    justify-content: first baseline;
+   font-style:bold;
+   background-color:;
+}
+.lin{
+    display: flex;
+    justify-content:flex-start;
+    align-items:flex-start;
+   color: black;}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color:none;
+    color:red;
+    padding: 20px 0;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color:#fff;
+    font-weight: bold;
+}
+
+.he {
+    font-size: 35px;
+    background-image: url('seamless-pattern-topic-digital-gadgets-modern-electronics-itemsvector-flat-cartoon-graphics_686727-28.avif');
+    background-size: cover;
+    color: black;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.hero h2 {
+    font-size: 60px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 60px;
+    text-decoration: none;
+    border: none;
+    margin-top: 20px;
+    font-size: 28px;
+    border-radius: 500px;
+}
+
+
+.video{
+    margin: 0px;
+    object-fit: cover;
+    width: 98vw;
+   height: 500px;
+    
+}
+

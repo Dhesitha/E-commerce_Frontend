@@ -1,0 +1,10 @@
+body{
+    margin: 0;
+    padding: 0;
+  
+  }
+  .row{
+    display: flex;
+    font-family:  slab serif;
+   
+  }

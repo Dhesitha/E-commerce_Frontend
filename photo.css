@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+.container{
+    margin-top: 20px;
+    
+}
+
+.tt{
+    display: flex;
+    justify-content: flex-end;
+    align-items:flex-end;
+    color:blue
+}
+
+.pp{
+    display: flex;
+    justify-content: flex-end;
+    align-items:flex-end;
+    color: red;}
+.pf{
+    display: flex;
+    justify-content: flex-end;
+    align-items:flex-end;
+
+}
+
+.cart{
+    display: flex;
+    background: blue;
+    color: white;
+    font-size: 15px;
+    width: 200px;
+
+}
+
+.Buy{
+    display: flex;
+    background: orange;
+    color: white;
+    font-size: 15px;
+    width: 200px;
+}
+
+.Watchlist{
+    display: flex;
+    background: greenyellow;
+    color: white;
+    font-size: 15px;
+    width: 200px;
+}
+
+ body{
+    display: flex;
+    margin: 0px;
+    padding: 0px;
+    background: url(background.jpg);
+    background-position: cover;
+    
+ }   
+.quantity{
+    width:100px;
+}

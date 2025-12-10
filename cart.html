@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> NEW TECH</title>
+    <link rel="icon" href="md_5afa55dcb7d8e.jpg">
+    
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" crossorigin="anonymous">
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js" crossorigin="anonymous"></script>
+
+    <script type="text/javascript">
+        function quantityChanged(e) {
+            var q = parseInt(e.srcElement.value);
+            var unit = parseFloat(e.srcElement.parentNode.previousElementSibling.textContent);
+        }
+
+        function calcTotal() {
+            var units = document.querySelectorAll("[id='unitPrice']");
+            var total = 0.00;
+
+            for (var i = 0; i < units.length; i++) {
+                total += parseFloat(units[i].textContent);
+            }
+
+            document.getElementById('Subtotal').textContent = total.toFixed(2);
+        }
+    </script>
+
+            
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="navbar bg-body-tertiary">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="#">
+                    
+                    <img src="md_5afa55dcb7d8e.jpg" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+                    <h6>Powerd by NewTech</h6>
+
+                    <div class="link">
+                        <a class="nav-link" href="login.html"><i class="fa fa-fw fa-user"></i>Sign in </a>&nbsp;&nbsp;&nbsp;&nbsp;
+                        <a class="nav-link"  href="register.html"><i class="fa fa-fw fa-user"></i>Register</a>
+                    </div>
+                    <a class="nav-link active"  href="index.html"><i class="fa fa-fw fa-home"></i><b>Home</b></a>
+                    <a class="nav-link" href="#"><i class="fa fa-fw fa-envelope"></i><b>Help & Contact</b></a>
+                </li>
+                
+               </a></div></nav>
+
+
+               <div class="row">
+                <div class="col-12">
+                    
+                        <i><u><h2 class="fw-bold text-center bg-fix">Shopping Cart</h2></u></i>
+                    </div>
+                </div>
+                <table  class="table table-border">
+                    <thead>
+                        <tr>
+                     <th scope="col">Product Id</th>
+                     <th scope="col">Item</th>
+                     <th scope="col">Item name</th>
+                     <th scope="col">Brand</th>
+                     <th scope="col">Item Price</th>
+                     <th scope="col">Quantity</th>
+
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                           <th scope="row">1</th> 
+                           <td><img src="14photo.jpg"  width="100px" ></td>
+                                  <td>laptop</td>
+                                  <td>Dell 3511 with MX350</td>
+                                  <td>LKR 305,000.00</td>
+                                  <td data-th="Quantity">
+                                    <input min="1" type="number" class="form-control form-control-lg text-center" value="1" onchange="quantityChanged(event)">
+                                </td>
+                                  <td><button class="btn btn-dark ms-auto"><i class="fas fa-trash"></i>Delete</button></td>
+                                  
+</tr>
+<tr>
+                                  <th scope="row">2</th> 
+                                  <td><img src="4photo.jpg"  width="100px" ></td>
+                                         <td>Smartphone</td>
+                                         <td>Apple</td>
+                                         <td>LKR 504,000.00</td>
+                                         <td data-th="Quantity">
+                                            <input min="1" type="number" class="form-control form-control-lg text-center" value="1" onchange="quantityChanged(event)">
+                                        </td>
+                                         <td><button class="btn btn-dark ms-auto"><i class="fas fa-trash"></i>Delete</button></td>
+                                  
+</tr>
+
+                    <tr>
+                        <th scope="row">3</th> 
+                                  <td><img src="5photo.jpg"  width="100px" ></td>
+                                         <td>Smartphone</td>
+                                         <td>Apple iphone 14 pro max 1 TB</td>
+                                         <td>LKR 435,000.00</td>
+                                         <td data-th="Quantity">
+                                            <input min="1" type="number" class="form-control form-control-lg text-center" value="1" onchange="quantityChanged(event)">
+                                        </td>
+                                         <td><button class="btn btn-dark ms-auto"><i class="fas fa-trash"></i>Delete</button></td>
+                                  
+                    </tr>
+                    <tr>
+                        <th scope="row">4</th> 
+                                  <td><img src="9photo.jpg"  width="100px" ></td>
+                                         <td>Smartphone</td>
+                                         <td>Google pixel 7 pro 5G 512GB</td>
+                                         <td>LKR 329,900.00</td>
+                                         <td data-th="Quantity">
+                                            <input min="1" type="number" class="form-control form-control-lg text-center" value="1" onchange="quantityChanged(event)">
+                                        </td>
+                                         <td><button class="btn btn-dark ms-auto"><i class="fas fa-trash"></i>Delete</button></td>
+                                  
+                    </tr>
+                        
+                    <tr>
+                        <th scope="row">5</th> 
+                                  <td><img src="12photo.jpg"  width="100px" ></td>
+                                         <td>Smartphone</td>
+                                         <td>Hp Envy x360 15-E 52501DX core i7 12th Gen Touch screen 2- in-1 laptop</td>
+                                         <td>LKR 315,000.00</td>
+                                         <td data-th="Quantity">
+                                            <input min="1" type="number" class="form-control form-control-lg text-center" value="1" onchange="quantityChanged(event)">
+                                        </td>
+                                         <td><button class="btn btn-dark ms-auto"> <i class="fas fa-trash"></i>Delete</button></td>
+                                  
+                    </tr>
+                </tbody>
+            </table>
+                    
+                   
+                    </tbody>
+                </table>
+
+                </div>
+                <div class="row g-4">
+                    <div class="col-3">
+                        <lable class="form-lable"></lable>
+                        Discount:LKR 673,625
+                    </div>
+                    <div class="col-3">
+                        <lable class="form-lable"></lable>
+                        Deliver Cost:LKR 00.00
+                    </div>
+                
+    <div class="col-3">
+        <lable class="form-lable"></lable>
+        Subtotal:LKR 2,694,500
+    </div>
+    <div class="col-3">
+        <lable class="form-lable"></lable>
+        Total:LKR 2,020,875
+    </div>
+<br><br><br><br><br>
+       </div>        
+<div class="col-sm-6 mb-3 mb-m-1 order-md-1 text-md-left">
+    <a href="index.html">
+        <i class="fas fa-arrow-left mr-2"></i>Continue Shopping</a>
+    
+</div>
+<div class="col-sm-6 order-md-2 text-right">
+    <a href="invoice.html" class="btn btn-primary mb-4 btn-lg pl-5 pr-5">Update Quantity</a>
+</div>
+
+<div class="col-sm-6 order-md-2 text-right">
+    <a href="invoice.html" class="btn btn-primary mb-4 btn-lg pl-5 pr-5">Checkout</a>
+</div>
+                
+            </div>
+                </div>
+                </div>
+                </body>
+                </html>
+                

@@ -1,0 +1,70 @@
+body {
+    background-image: url('login background.jpg');
+    background-position:center;
+    background-size: cover;
+     margin:0;
+    padding:0 ;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-form {
+    background-color:lightblue;
+    border-radius:100px;
+    padding: 100px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    width: 500px;
+    text-align: center;
+}
+
+.login-form h2 {
+    color:red;
+}
+
+.form-group {
+    margin: 30px 0;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.btn {
+    width: 100%;
+    padding: 100px;
+    background-color:blue;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color:blue;
+}
+
+.um{
+    display: flex;
+    justify-content:first baseline; 
+    width:300px;
+}
+
+.ps{
+    display: flex;
+    justify-content: first baseline;
+}
+
+.checkbox{
+    display: flex;
+    justify-content: first baseline;
+}
+
